@@ -47,6 +47,20 @@ npm run build
 
 frontend をホストで実行する場合は Node.js 20.19 以上、または Node.js 22.12 以上を利用します。
 
+## Roadmap
+
+- [x] Laravel・Vue・MySQL の開発環境構築
+- [x] Health API と Vue からの疎通確認
+- [x] チーム・球場・試合のデータモデル整備
+- [ ] 実在するNPBチーム・球場データの投入
+- [ ] 試合予定APIと一覧画面の実装
+- [ ] 観戦予定・観戦記録の管理
+- [ ] 天気API連携
+
+## Documents
+
+- [Database Design](docs/database.md)
+
 ## Issue #1
 
 初期対応として、Laravel・Vue・MySQL の開発環境、Health API、Vue からの API 疎通、GitHub Actions を整備しました。詳細は [docs/issue-1.md](docs/issue-1.md) を参照してください。
