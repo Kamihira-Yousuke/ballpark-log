@@ -18,6 +18,9 @@ class FakeBaseballApiClientTest extends TestCase
 
         $this->assertSame(200, $games->status);
         $this->assertSame('fake-game-1', $games->data['games'][0]['external_id']);
+        $this->assertSame('東京ドーム', $games->data['games'][0]['stadium']['name']);
+        $this->assertSame('fake-game-update', $games->data['games'][1]['external_id']);
+        $this->assertSame('未登録チーム', $games->data['games'][2]['home_team']['name']);
         $this->assertSame(['date' => '2026-03-27'], $games->data['query']);
         $this->assertSame('fake-game-1', $game->data['game']['external_id']);
         $this->assertSame('読売ジャイアンツ', $teams->data['teams'][0]['name']);
