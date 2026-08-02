@@ -32,6 +32,12 @@ docker compose exec backend php artisan migrate
 docker compose exec backend php artisan db:seed
 ```
 
+外部野球APIから試合予定を同期する場合は、日付範囲を指定して Import Command を実行します。
+
+```bash
+docker compose exec backend php artisan baseball:import-games --from=2026-03-01 --to=2026-03-31
+```
+
 ## URLs
 
 - Frontend: http://localhost:5173
@@ -59,6 +65,7 @@ frontend をホストで実行する場合は Node.js 20.19 以上、または N
 - [x] Health API と Vue からの疎通確認
 - [x] チーム・球場・試合のデータモデル整備
 - [x] 実在するNPBチーム・球場データの投入
+- [x] 外部API試合予定のDTO変換・DB同期基盤
 - [ ] 試合予定APIと一覧画面の実装
 - [ ] 観戦予定・観戦記録の管理
 - [ ] 天気API連携
@@ -68,6 +75,7 @@ frontend をホストで実行する場合は Node.js 20.19 以上、または N
 - [Database Design](docs/database.md)
 - [NPB Master Data](docs/npb-master-data.md)
 - [Baseball API Client](docs/baseball-api.md)
+- [Game Schedule Import](docs/game-schedule-import.md)
 
 ## External Baseball API
 
