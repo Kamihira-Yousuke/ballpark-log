@@ -26,6 +26,12 @@ docker compose exec backend php artisan key:generate
 docker compose exec backend php artisan migrate
 ```
 
+初期マスタデータも投入する場合は Seeder を実行します。
+
+```bash
+docker compose exec backend php artisan db:seed
+```
+
 ## URLs
 
 - Frontend: http://localhost:5173
@@ -52,7 +58,7 @@ frontend をホストで実行する場合は Node.js 20.19 以上、または N
 - [x] Laravel・Vue・MySQL の開発環境構築
 - [x] Health API と Vue からの疎通確認
 - [x] チーム・球場・試合のデータモデル整備
-- [ ] 実在するNPBチーム・球場データの投入
+- [x] 実在するNPBチーム・球場データの投入
 - [ ] 試合予定APIと一覧画面の実装
 - [ ] 観戦予定・観戦記録の管理
 - [ ] 天気API連携
@@ -60,6 +66,7 @@ frontend をホストで実行する場合は Node.js 20.19 以上、または N
 ## Documents
 
 - [Database Design](docs/database.md)
+- [NPB Master Data](docs/npb-master-data.md)
 
 ## Issue #1
 
