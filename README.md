@@ -14,8 +14,11 @@ Laravel と Vue.js で作る、プロ野球の試合予定・観戦予定・観�
 
 ```bash
 cp backend/.env.example backend/.env
-docker compose up --build
+docker compose up --build -d
+docker compose exec backend php artisan key:generate
 ```
+
+ホストの `3306` が利用中の場合は、`MYSQL_PORT=3307 docker compose up --build -d` のように MySQL の公開ポートを変更できます。
 
 別ターミナルで初回マイグレーションを実行します。
 
