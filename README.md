@@ -67,6 +67,11 @@ frontend をホストで実行する場合は Node.js 20.19 以上、または N
 
 - [Database Design](docs/database.md)
 - [NPB Master Data](docs/npb-master-data.md)
+- [Baseball API Client](docs/baseball-api.md)
+
+## External Baseball API
+
+外部野球APIへのアクセスは `BaseballApiInterface` 経由で行います。APIキーやBase URLは `backend/.env` の `BASEBALL_API_*` に設定し、テストや外部API未接続の開発では `BASEBALL_API_DRIVER=fake` を利用できます。
 
 ## Issue #1
 
